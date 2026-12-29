@@ -1,0 +1,42 @@
+name: three-os
+on:
+  workflow_dispatch:
+  push:
+jobs:
+  specs:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Print specs
+        shell: python
+        run: |
+          import os, platform, shutil
+          lines=[]
+          lines.append(f"os={platform.system()} {platform.release()}")
+          lines.append(f"machine={platform.machine()}")
+          lines.append(f"processor={platform.processor()}")
+          lines.append(f"cpu_count={os.cpu_count()}")
+          total,used,free=shutil.disk_usage(os.getcwd())
+          lines.append(f"disk_total_gb={total/1e9:.1f} disk_free_gb={free/1e9:.1f}")
+          try:
+              import subprocess
+              if platform.system()=="Darwin":
+                  lines.append(subprocess.check_output(["sysctl","-n","machdep.cpu.brand_string","hw.memsize"],text=True))
+              elif platform.system()=="Linux":
+                  lines.append(open("/proc/meminfo").readline().strip())
+                  lines.append(subprocess.check_output("grep -m1 'model name' /proc/cpuinfo",shell=True,text=True).strip())
+              elif platform.system()=="Windows":
+                  lines.append(subprocess.check_output(["powershell","-Command","(Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory; (Get-CimInstance Win32_Processor).Name"],text=True))
+          except Exception as e:
+              lines.append(f"extra_error={e}")
+          text="\n".join(lines)
+          print(text)
+          open(f"specs-{platform.system()}.txt","w").write(text)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: specs-${{ matrix.os }}
+          path: specs-*.txt
