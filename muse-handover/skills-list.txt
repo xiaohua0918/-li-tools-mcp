@@ -1,0 +1,149 @@
+Custom skills: 49 directories
+
+- ad-creative
+  path: ~/workspace/custom-skills/ad-creative/
+  When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles when cr
+- adapted_translated_posts
+  path: ~/workspace/custom-skills/adapted_translated_posts/
+  Adapted Translated Posts
+- anatomy-reveal
+  path: ~/workspace/custom-skills/anatomy-reveal/
+  Build any physical object (a product, a tool, furniture, an instrument, a shoe, a vehicle, a piece of jewellery, kitchenware, a toy, even a fruit or a flower) as a crafted isometric "anatomy" figure m
+- awesome-muse-prompts
+  path: ~/workspace/custom-skills/awesome-muse-prompts/
+  117条现成提示词库，查 data/ 与 topics/ 按主题取用，改写后使用不照抄发布。
+- bulk_email_cleanup
+  path: ~/workspace/custom-skills/bulk_email_cleanup/
+  Bulk Email Cleanup
+- cinetic
+  path: ~/workspace/custom-skills/cinetic/
+  Direct, animate, score and review films using the Cinetic Remotion kit. Use for existing Cinetic projects, React or Remotion video requests, and explicit requests for the Cinetic 2 motion library, fra
+- copywriting
+  path: ~/workspace/custom-skills/copywriting/
+  When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, o
+- darwin-skill
+  path: ~/workspace/custom-skills/darwin-skill/
+  达尔文.skill (Darwin Skill 3.1): evolves and scores SKILL.md files. Use on: 优化skill, skill评分, skill打分, skill体检, 自动优化, 达尔文, darwin, optimize skill. Runs a skill against a bare-model baseline, blind-judges
+- define-goal
+  path: ~/workspace/custom-skills/define-goal/
+  Help the user define a concrete, measurable goal before starting work, especially when they ask to use the goal tool, create a goal, set an objective, clarify success criteria, or turn a fuzzy intenti
+- device_charging_diagnosis
+  path: ~/workspace/custom-skills/device_charging_diagnosis/
+  Device Charging and Battery Diagnosis
+- domestic_ecommerce_images
+  path: ~/workspace/custom-skills/domestic_ecommerce_images/
+  Domestic Ecommerce Product Images
+- find-skills
+  path: ~/workspace/custom-skills/find-skills/
+  Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilities. This sk
+- gpt-6-3-astra-cases
+  path: ~/workspace/custom-skills/gpt-6-3-astra-cases/
+  Find real things people made with GPT‑6.3 Astra (films, games, 3D scenes, UI, data visualizations, agents, code), how they made them, and recipes for the hottest ones, from the Awesome GPT‑6.3 Astra l
+- hatch-pet
+  path: ~/workspace/custom-skills/hatch-pet/
+  Create, repair, validate, visually QA, and package Codex-compatible animated pets and pet spritesheets from character art, generated images, company or prospect brand cues, or visual references. Use w
+- hook-writing-20
+  path: ~/workspace/custom-skills/hook-writing-20/
+  让读者停下滑动的20条写作法则。写推文/帖子开头钩子、爆款文案时使用。来源 X @0xjackkk 2026-12-28 帖子配图整理。
+- humanize-zh
+  path: ~/workspace/custom-skills/humanize-zh/
+  检测并减少中文文本的 AI 味：套话词、句长整齐、翻译腔、排比堆砌、空洞总结。用于发帖、文案、文章发布前自查改写，保留原意和作者语气。
+- jupyter-notebook
+  path: ~/workspace/custom-skills/jupyter-notebook/
+  Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the bundled templates and run the helper script `new_notebook.py` t
+- last30days
+  path: ~/workspace/custom-skills/last30days/
+  Research the last 30 days; doctor diagnoses broken sources.
+- lieflat-less-ai-tone
+  path: ~/workspace/custom-skills/lieflat-less-ai-tone/
+  三层去 AI 味：脚本检测出分级报告（A 机械改/B 建议改/C 只报告/X 已否决/F 指纹）+ 语义层判读（同义重命名/衔接连环/结论冒号/同构三连），先向用户交付专业、可读的改前报告，列出本篇指标、研究显著性、原文例句和具体改法；收到用户回复后按白名单规则改写，复测并生成前后对比报告（默认 Markdown，与文稿同格式）。规则基于两轮实测（629 篇对照 + 270 对同题同事实配对复测）
+- modern-web-guidance
+  path: ~/workspace/custom-skills/modern-web-guidance/
+  |
+- motion-design
+  path: ~/workspace/custom-skills/motion-design/
+  >
+- muse-active-learning
+  path: ~/workspace/custom-skills/muse-active-learning/
+  Muse 在任务卡住、结果不符，或准备降低标准、说做不到、请用户付费或补充信息时使用。先判断问题，技术问题先查记忆，缺少适用方法时按需搜索。新方案经用户确认后使用，验收满意后记录。
+- muse-agent-operations-kit
+  path: ~/workspace/custom-skills/muse-agent-operations-kit/
+  Reference kit for long-term personal-agent operations — mechanical gates, ledgers, verification discipline, mechanism pruning. Consult when designing scheduled jobs, verification checklists, or review
+- muse-chat-relay
+  path: ~/workspace/custom-skills/muse-chat-relay/
+  Move work in progress to a dedicated side chat with a self-contained handover note (/relay, manual trigger only). Also add-on relay: pass a new request to a side chat that already owns the work, as a 
+- muse-skill-manager
+  path: ~/workspace/custom-skills/muse-skill-manager/
+  Muse 技能管理中心。用户说装了太多 Skill 记不清、想盘点已安装技能、做技能管理面板、查哪些技能吃灰/重复/冲突、清理闲置技能时使用。只读扫描系统与自定义技能目录，分类盘点、健康体检（绿黄橙红四色）、生成可视化管理空间；使用数据查不到就标未知绝不编造，清理必须经用户确认、先归档可恢复、绝不擅自删除。
+- muse-xkit
+  path: ~/workspace/custom-skills/muse-xkit/
+  Read X (Twitter) without an API key or account cookies — read posts, read comments, scrape account timelines, search X in five languages, track X trends and keyword velocity, and pull Chinese-platform
+- openclash_mihomo_maintenance
+  path: ~/workspace/custom-skills/openclash_mihomo_maintenance/
+  OpenClash Mihomo Subscription Maintenance
+- pasteable_terminal_commands
+  path: ~/workspace/custom-skills/pasteable_terminal_commands/
+  Pasteable Terminal Commands
+- photo-reverse-prompt
+  path: ~/workspace/custom-skills/photo-reverse-prompt/
+  把一张参考照片反推成一段能还原照片的英文生图提示词，适合拿真人手机自拍生成真实感的 AI 人物。用户发来一张照片并说「反推」「出提示词」「照着这张图写提示词」，或者在做 AI UGC 视频时需要从参考照片生成人物时使用。
+- platform_console_walkthrough
+  path: ~/workspace/custom-skills/platform_console_walkthrough/
+  Platform Console Walkthrough
+- playwright
+  path: ~/workspace/custom-skills/playwright/
+  Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrappe
+- ponytail
+  path: ~/workspace/custom-skills/ponytail/
+  >
+- presentation_design_gate
+  path: ~/workspace/custom-skills/presentation_design_gate/
+  Presentation and Card Design Gate
+- pricing
+  path: ~/workspace/custom-skills/pricing/
+  When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-seat vs usage, freemium and trials, will
+- reanimate
+  path: ~/workspace/custom-skills/reanimate/
+  
+- reference_video_remake
+  path: ~/workspace/custom-skills/reference_video_remake/
+  Reference Video Remake
+- reference_visual_fidelity
+  path: ~/workspace/custom-skills/reference_visual_fidelity/
+  Reference Visual Fidelity
+- scrapling
+  path: ~/workspace/custom-skills/scrapling/
+  Scrape web pages using Scrapling with HTTP requests, stealth browsers, JavaScript rendering, browser actions, API response capture, concurrent spiders, and adaptive parsing. Use when asked to scrape, 
+- secure_credential_replacement
+  path: ~/workspace/custom-skills/secure_credential_replacement/
+  Secure Credential Replacement
+- security-best-practices
+  path: ~/workspace/custom-skills/security-best-practices/
+  Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best practices guidance, a security review/repo
+- security-threat-model
+  path: ~/workspace/custom-skills/security-threat-model/
+  Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, and writes a concise Markdown threat model. Trigger only when the use
+- self_hosted_service_fit
+  path: ~/workspace/custom-skills/self_hosted_service_fit/
+  Self-Hosted Service Fit
+- sprite-pipeline
+  path: ~/workspace/custom-skills/sprite-pipeline/
+  Generate and normalize 2D sprite animations. Use when the user asks for full-strip generation from approved source frames, consistent anchor and scale normalization, or preview assets for browser-game
+- superpowers
+  path: ~/workspace/custom-skills/superpowers/
+  You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a
+- tech-news-collector
+  path: ~/workspace/custom-skills/tech-news-collector/
+  收集科技/AI 新闻、软件更新日志、规则更新给用户发帖用。每日从 Keenable、muse-xkit、last30days、GitHub 热门收集，去重、联网核实官方来源、按发帖价值打分，输出中文清单带来源链接，并建议做知识卡还是发帖。用户说收集新闻、今日科技新闻、软件更新、规则变化、找发帖素材时使用。
+- third_party_tool_evaluation
+  path: ~/workspace/custom-skills/third_party_tool_evaluation/
+  Third-Party Tool Evaluation
+- video-shotcraft
+  path: ~/workspace/custom-skills/video-shotcraft/
+  Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound design. Use for full product promos, repro
+- web-game-foundations
+  path: ~/workspace/custom-skills/web-game-foundations/
+  Set browser-game architecture before implementation. Use when the user needs engine choice, simulation and render boundaries, input model, asset organization, or save/debug/performance strategy.
+- zh-en-post-translate
+  path: ~/workspace/custom-skills/zh-en-post-translate/
+  中译英社媒发帖：先中文稿经 Li 确认，再译英文。避英文 AI 味、短句、数字具体、保留作者语气。用于 @LiAuditsAI 英文号及一切中译英短帖。
