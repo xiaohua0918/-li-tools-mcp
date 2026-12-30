@@ -1,0 +1,5 @@
+id: "custom.workers-ai"
+title: "Cloudflare Workers AI"
+description: "Cloudflare Workers AI free tier (10000 Neurons/day) via existing custom.cloudflare-workers credential; needs Workers AI Edit permission on that token."
+include_in_prompt: true
+require_auth: true

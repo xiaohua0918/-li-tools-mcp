@@ -1,0 +1,6 @@
+id: "custom.amd-tokenlab"
+title: "AMD Token Lab"
+description: "Call open models hosted on AMD GPUs through the OpenAI-compatible Token Lab API, listing models and sending chat completions."
+include_in_prompt: true
+require_auth: true
+aliases: ["Token Lab", "AMD TokenLab"]

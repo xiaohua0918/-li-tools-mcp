@@ -1,0 +1,6 @@
+id: "custom.firecrawl"
+title: "Firecrawl"
+description: "Search, scrape and parse the live web through Firecrawl MCP, keyless free tier with no registration."
+include_in_prompt: true
+require_auth: false
+aliases: ["Firecrawl MCP"]

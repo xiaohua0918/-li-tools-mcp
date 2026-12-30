@@ -1,0 +1,6 @@
+id: "custom.keenable"
+title: "Keenable"
+description: "Search and fetch the live web through Keenable MCP, keyless free tier with no registration."
+include_in_prompt: true
+require_auth: false
+aliases: ["Keenable MCP", "Keenable search"]

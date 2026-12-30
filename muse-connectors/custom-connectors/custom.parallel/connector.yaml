@@ -1,0 +1,6 @@
+id: "custom.parallel"
+title: "Parallel"
+description: "Search and fetch the live web through Parallel MCP, free with no registration."
+include_in_prompt: true
+require_auth: false
+aliases: ["Parallel MCP"]
